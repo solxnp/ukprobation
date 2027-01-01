@@ -54,8 +54,8 @@
       priceUsd: 19,
       priceDisplay: '£15 / $19 one-off',
       badge: 'Optional Add-On · Core Web Tools Stay Free',
-      // Replace checkoutUrl with live https://... Creem checkout link when ready:
-      checkoutUrl: '',
+      // Live Creem checkout link (Product ID: prod_S56aFhHbQv70XYrOGZ7zF):
+      checkoutUrl: 'https://www.creem.io/product/prod_S56aFhHbQv70XYrOGZ7zF',
       checkoutProvider: 'Creem',
       fallbackTitle: 'Direct Creem Checkout Pending Activation — Free Web Tools Are 100% Live',
       fallbackNote:

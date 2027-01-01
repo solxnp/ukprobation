@@ -236,12 +236,12 @@ test('P0 regression: safeExternalUrl preserves empty fallback and resolveToolkit
   assert.equal(Roster.safeExternalUrl('https://creem.io/checkout/pack', ''), 'https://creem.io/checkout/pack');
   assert.equal(Roster.safeExternalUrl('', undefined), '#');
 
-  // Current default config uses empty checkoutUrl -> placeholder mode
-  assert.deepEqual(Roster.resolveToolkitCta(Config.toolkitProduct), { mode: 'placeholder', url: '' });
+  // Default config now points to live Creem checkout; empty/invalid still fall back to placeholder mode
+  assert.deepEqual(Roster.resolveToolkitCta({ checkoutUrl: '' }), { mode: 'placeholder', url: '' });
   assert.deepEqual(Roster.resolveToolkitCta({ checkoutUrl: 'javascript:void(0)' }), { mode: 'placeholder', url: '' });
-  assert.deepEqual(Roster.resolveToolkitCta({ checkoutUrl: 'https://www.creem.io/checkout/ukprobation-pack' }), {
+  assert.deepEqual(Roster.resolveToolkitCta(Config.toolkitProduct), {
     mode: 'live',
-    url: 'https://www.creem.io/checkout/ukprobation-pack',
+    url: 'https://www.creem.io/product/prod_S56aFhHbQv70XYrOGZ7zF',
   });
 });
 
