@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methodology &amp; ERA 1996 Sources | UKProbationCheck</title>
+  <meta name="description" content="Exact UK 2027 6-month unfair dismissal calculation rules, month-end leap-year handling, ERA s.97(2) statutory notice add-on, and official GOV.UK / ACAS references.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <link rel="canonical" href="https://ukprobation.solxkit.com/methodology.html">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <meta property="og:title" content="Methodology &amp; ERA 1996 Sources | UKProbationCheck">
+  <meta property="og:description" content="Exact UK 2027 6-month unfair dismissal calculation rules, month-end leap-year handling, ERA s.97(2) statutory notice add-on, and official GOV.UK / ACAS references.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ukprobation.solxkit.com/methodology.html">
+</head>
+<body>
+  <div class="deadline-strip">
+    UK Employment Rights Act (Effective 1 January 2027): Unfair Dismissal Threshold Cut to 6 Months · Compensation Cap Removed · Written Reasons at 6 Months
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./assets/favicon.svg" alt="" width="24" height="24">
+        <span>UKProbationCheck</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="./index.html#single-checker-root">6-Month Cliff Checker</a>
+        <a href="./index.html#bulk-roster-root">Local CSV Scanner</a>
+        <a href="./index.html#letters-root">ACAS Templates</a>
+        <a href="./index.html#hr-software-root">6 UK HR Tools</a>
+        <a href="./methodology.html">Methodology</a>
+        <a href="./disclosure.html">Privacy &amp; Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Transparent UK Statutory Date Math · Verified 2027-01-01</span>
+        <h1>Calculation Methodology &amp; UK Employment Rights Act Sources</h1>
+        <p class="hero-sub">Exact calendar arithmetic, leap-year clamping, 1 January 2027 transition rules, and ERA 1996 s.97(2) statutory notice logic used by UKProbationCheck.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <article class="card prose">
+          <h2>1. Exact 6-Month Qualifying Date Rule (Day Before Anniversary)</h2>
+          <ul>
+            <li><strong>Calendar Month Computation:</strong> All calculations run in pure UTC calendar dates (<code>YYYY-MM-DD</code>) to eliminate local browser timezone drift.</li>
+            <li><strong>Day-Before Rule:</strong> Under UK continuous employment computation, an employee completes 6 months of continuous service on the calendar day immediately preceding their 6-month anniversary (e.g. start <code>1 Sep 2026</code> &rarr; 6m anniversary <code>1 Mar 2027</code> &rarr; protection triggers <code>28 Feb 2027</code>).</li>
+            <li><strong>Month-End &amp; Leap-Year Clamping:</strong> When the start day exceeds the target month’s length (e.g. <code>31 Aug 2026</code> + 6 months), the anniversary clamps cleanly to the last day of February (<code>28 Feb 2027</code> in non-leap years, <code>29 Feb 2028</code> in leap years) rather than overflowing into March. The day-before completion date is then <code>27 Feb 2027</code> (non-leap) or <code>28 Feb 2028</code> (leap).</li>
+          </ul>
+          <h2>2. 1 January 2027 Transition Cohort</h2>
+          <ul>
+            <li><strong>Effective Date:</strong> <code>1 January 2027</code>. Ordinary unfair dismissal qualifying period drops from 2 years to 6 months, the statutory compensatory award cap is removed, and written reasons for dismissal (ERA s.92) drop to 6 months.</li>
+            <li><strong>Pre-1 July 2026 Hires:</strong> Employees hired before 1 July 2026 (who did not already have 2 years’ service) acquire statutory ordinary unfair dismissal protection immediately on <code>1 January 2027</code>.</li>
+          </ul>
+          <h2>3. ERA 1996 s.86 &amp; s.97(2) Statutory Notice / PILON Trap</h2>
+          <ul>
+            <li><strong>1-Week Statutory Minimum:</strong> Once continuously employed for at least 1 month (and under 2 years), statutory minimum notice is 1 week (7 calendar days).</li>
+            <li><strong>PILON / No-Notice Add-On:</strong> Under ERA s.97(2), even if employment ends immediately with Payment in Lieu of Notice (PILON) or without notice, the 7-day statutory minimum notice is still added to compute statutory Effective Date of Termination (EDT) for qualifying service.</li>
+            <li><strong>Worked Notice Mode:</strong> Effective notice deducted from the last safe EDT is <code>max(7 statutory days, contractual notice days)</code>.</li>
+            <li><strong>Review Buffer:</strong> Recommended probation review meeting date subtracts your chosen buffer (default 14 days) from the latest safe notice date to allow fair invitation, meeting, decision, and appeal time.</li>
+          </ul>
+          <h2>4. Official UK References</h2>
+          <ul>
+            <li><strong>GOV.UK — Dismissing Staff &amp; Notice Periods:</strong> <a href="https://www.gov.uk/dismiss-staff" target="_blank" rel="noopener noreferrer">https://www.gov.uk/dismiss-staff</a></li>
+            <li><strong>ACAS — Managing Probation &amp; Dismissals:</strong> <a href="https://www.acas.org.uk/dismissals" target="_blank" rel="noopener noreferrer">https://www.acas.org.uk/dismissals</a></li>
+            <li><strong>UK Legislation — Employment Rights Act 1996 (s.86, s.92, s.97, s.108):</strong> <a href="https://www.legislation.gov.uk/ukpga/1996/18/contents" target="_blank" rel="noopener noreferrer">https://www.legislation.gov.uk/ukpga/1996/18/contents</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>UKProbationCheck</h4>
+          <p>100% browser-local UK 2027 6-month unfair dismissal cliff calculator, bulk CSV probation roster scanner, RFC 5545 .ics reminder generator &amp; ACAS-aligned operational templates. Zero staff data uploaded. Verified 2027-01-01.</p>
+        </div>
+        <div>
+          <h4>UK 2027 Probation Guides</h4>
+          <ul>
+            <li><a href="./guides/uk-6-month-probation-cliff-2027-guide.html">1 January 2027 Law</a></li>
+            <li><a href="./guides/pilon-statutory-notice-trap-era-s97.html">ERA s.97(2) PILON Trap</a></li>
+            <li><a href="./guides/2026-h2-hires-transition-checklist.html">2026 H2 Transition</a></li>
+            <li><a href="./guides/probation-extension-vs-statutory-6-month-limit.html">Probation Extensions</a></li>
+            <li><a href="./guides/day-one-rights-acas-fair-probation-process.html">Day-One Rights &amp; ACAS</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>UK HR Software Comparisons</h4>
+          <ul>
+            <li><a href="./compare/brighthr-vs-breathehr-vs-employment-hero.html">BrightHR vs BreatheHR vs Employment Hero (2027)</a></li>
+            <li><a href="./compare/charliehr-vs-factorial-vs-breathehr.html">CharlieHR vs Factorial vs BreatheHR (2027)</a></li>
+            <li><a href="./compare/deel-vs-employment-hero-uk-remote-teams.html">Deel vs Employment Hero (2027)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Sister UK Compliance Tools &amp; Legal</h4>
+          <ul>
+            <li><a href="https://ukmtd.solxkit.com/" target="_blank" rel="noopener noreferrer">UKMTDCalc (April 2027 £30k MTD)</a></li>
+            <li><a href="https://ukbik.solxkit.com/" target="_blank" rel="noopener noreferrer">UKBiKCalc (April 2027 Mandatory BiK &amp; July Class 1A)</a></li>
+            <li><a href="./methodology.html">ERA 1996 Methodology &amp; Sources</a></li>
+            <li><a href="./disclosure.html">Zero-Upload Privacy &amp; Affiliate Disclosure</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Informational &amp; operational workflow tool only — NOT regulated UK legal advice. Always verify contractual clauses, ACAS Code of Practice steps, and Day-One statutory protections with a qualified UK employment solicitor or ACAS before taking dismissal action. Partner links on this page carry rel=&quot;sponsored&quot; and may earn us a referral commission at no extra cost to you. Calculator results, deadline math, and risk rankings are 100% independent.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

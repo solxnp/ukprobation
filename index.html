@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UKProbationCheck — UK 2027 6-Month Unfair Dismissal Cliff Calculator &amp; Local CSV Probation Scanner</title>
+  <meta name="description" content="Free 100% browser-local UK 1 January 2027 6-month unfair dismissal cliff calculator, ERA s.97(2) PILON statutory notice checker, bulk staff CSV scanner, .ics alerts &amp; ACAS-aligned templates.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <link rel="canonical" href="https://ukprobation.solxkit.com/">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <meta property="og:title" content="UKProbationCheck — UK 2027 6-Month Unfair Dismissal Cliff Calculator &amp; Local CSV Probation Scanner">
+  <meta property="og:description" content="Free 100% browser-local UK 1 January 2027 6-month unfair dismissal cliff calculator, ERA s.97(2) PILON statutory notice checker, bulk staff CSV scanner, .ics alerts &amp; ACAS-aligned templates.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ukprobation.solxkit.com/">
+</head>
+<body>
+  <div class="deadline-strip">
+    UK Employment Rights Act (Effective 1 January 2027): Unfair Dismissal Threshold Cut to 6 Months · Compensation Cap Removed · Written Reasons at 6 Months
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./assets/favicon.svg" alt="" width="24" height="24">
+        <span>UKProbationCheck</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="./index.html#single-checker-root">6-Month Cliff Checker</a>
+        <a href="./index.html#bulk-roster-root">Local CSV Scanner</a>
+        <a href="./index.html#letters-root">ACAS Templates</a>
+        <a href="./index.html#hr-software-root">6 UK HR Tools</a>
+        <a href="./methodology.html">Methodology</a>
+        <a href="./disclosure.html">Privacy &amp; Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">100% Browser-Local · Works Offline (HTTP &amp; file://) · UK Employment Rights Act 1 Jan 2027</span>
+        <h1>UK 6-Month Unfair Dismissal Cliff Calculator &amp; Local Probation Roster Scanner (2027)</h1>
+        <p class="hero-sub">
+          From <strong>1 January 2027</strong>, UK ordinary unfair dismissal protection drops from 2 years to <strong>6 months</strong> with <strong>uncapped compensation</strong>—and statutory written reasons (ERA s.92) drop to 6 months too. Calculate exact protection dates, avoid the <strong>ERA s.97(2) PILON 1-week statutory notice trap</strong>, scan your entire staff CSV locally with zero uploads, export Outlook/Google <code>.ics</code> alerts, and generate ACAS-aligned operational letters.
+        </p>
+        <div class="disclosure-bar">
+          <strong>Zero-Upload Privacy &amp; Legal Notice:</strong> 100% of employee names, dates, CSV scans, and letters stay strictly inside your browser tab (zero servers, zero uploads, works offline). Informational &amp; operational workflow tool only — NOT regulated UK legal advice. Always verify contractual clauses, ACAS Code of Practice steps, and Day-One statutory protections with a qualified UK employment solicitor or ACAS before taking dismissal action.
+        </div>
+        <div class="day-one-banner" role="note">
+          <strong>Day-One Rights Warning: Protection against unlawful discrimination (Equality Act 2010), pregnancy/maternity dismissal, whistleblowing, health &amp; safety detriment, trade union activities, and asserting statutory rights applies from DAY ONE of employment — regardless of the 6-month unfair dismissal threshold.</strong>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-pill">
+            <div class="label">New Qualifying Period</div>
+            <div class="value danger">6 Months (Day Before)</div>
+            <div class="sub">Down from 2 years on 1 Jan 2027</div>
+          </div>
+          <div class="stat-pill">
+            <div class="label">Compensatory Award Cap</div>
+            <div class="value danger">Uncapped</div>
+            <div class="sub">Cap removed from 1 Jan 2027</div>
+          </div>
+          <div class="stat-pill">
+            <div class="label">ERA s.97(2) Notice Floor</div>
+            <div class="value amber">+7 Days Statutory</div>
+            <div class="sub">Added to EDT even with PILON</div>
+          </div>
+          <div class="stat-pill">
+            <div class="label">Pre-1 Jul 2026 Hires</div>
+            <div class="value brand">Protected 1 Jan 2027</div>
+            <div class="sub">Immediate transition cohort</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="single-checker-root">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Step 1: Single-Employee 6-Month Cliff &amp; ERA s.97(2) Notice Calculator</h2>
+            <p class="section-desc">
+              Handles month-end &amp; leap-year clamping (e.g. 31 Aug &rarr; 28/29 Feb), pre-1 July 2026 direct transitions, statutory 1-week PILON add-on, contractual notice, and review/appeal buffers.
+            </p>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-sm" data-single-preset="standard-urgent">Preset: Urgent Month-5 Hire</button>
+            <button type="button" class="btn btn-sm" data-single-preset="pre-july-2026">Preset: Pre-1 Jul 2026 Hire</button>
+            <button type="button" class="btn btn-sm" data-single-preset="aug-31-boundary">Preset: 31 Aug Boundary</button>
+            <button type="button" class="btn btn-sm" data-single-preset="pilon-trap">Preset: 4w Notice PILON Trap</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="controls-grid">
+            <div class="control-field">
+              <label for="emp-name">Employee Name (Local Only)</label>
+              <input id="emp-name" type="text" value="Alex Taylor" autocomplete="off">
+              <span class="hint">Used only to auto-fill .ics &amp; letters below.</span>
+            </div>
+            <div class="control-field">
+              <label for="emp-dept">Department / Team</label>
+              <input id="emp-dept" type="text" value="Operations" autocomplete="off">
+              <span class="hint">Optional label for calendar &amp; letters.</span>
+            </div>
+            <div class="control-field">
+              <label for="emp-start-date">Continuous Employment Start Date</label>
+              <input id="emp-start-date" type="date" value="">
+              <span class="hint">Protection triggers day before 6m anniversary.</span>
+            </div>
+            <div class="control-field">
+              <label for="emp-as-of-date">Assessment Date (Default: Today)</label>
+              <input id="emp-as-of-date" type="date" value="">
+              <span class="hint">Change to simulate any future review date.</span>
+            </div>
+            <div class="control-field">
+              <label for="emp-notice-val">Contractual Probation Notice</label>
+              <div class="inline-pair">
+                <input id="emp-notice-val" type="number" min="0" max="365" step="1" value="1" aria-label="Contractual notice value">
+                <select id="emp-notice-unit" aria-label="Contractual notice unit">
+                  <option value="weeks" selected>Weeks</option>
+                  <option value="days">Days</option>
+                </select>
+              </div>
+              <span class="hint">UK statutory minimum is 1 week (7d) once &ge;1 month employed.</span>
+            </div>
+            <div class="control-field">
+              <label for="emp-dismissal-mode">Dismissal / Notice Mode (ERA s.97(2))</label>
+              <select id="emp-dismissal-mode">
+                <option value="worked" selected>Worked Notice (Max of Statutory 7d or Contractual)</option>
+                <option value="pilon">PILON / Immediate Dismissal (ERA s.97(2) 7d Statutory Floor)</option>
+              </select>
+              <span class="hint">PILON still adds 7 statutory days to EDT; requires express clause.</span>
+            </div>
+            <div class="control-field">
+              <label for="emp-review-buffer">Review &amp; Appeal Buffer (Days)</label>
+              <input id="emp-review-buffer" type="number" min="0" max="90" step="1" value="14">
+              <span class="hint">Recommended advance margin before latest safe notice date.</span>
+            </div>
+          </div>
+
+          <div id="single-status-banner" class="alert-box alert-brand" role="status"></div>
+          <div id="single-transition-banner" class="alert-box alert-danger hidden" role="status"></div>
+          <div class="stat-grid" id="single-stats-grid"></div>
+          <div id="single-timeline-wrap"></div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="btn-single-ics">Download Employee 60/30/14d Reminders (.ics)</button>
+            <button type="button" class="btn" id="btn-single-to-letters">Populate 4 ACAS Operational Letters Below &darr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="bulk-roster-root">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Step 2: 100% Browser-Local Bulk Staff CSV Probation Scanner</h2>
+            <p class="section-desc">
+              Upload, drag-and-drop, or paste your staff roster CSV. Auto-detects <code>Name</code>, <code>Start Date</code> (ISO or UK <code>DD/MM/YYYY</code>), <code>Notice Weeks/Days</code>, and <code>Department</code>. Zero bytes leave your computer.
+            </p>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary btn-sm" id="btn-load-sample-csv">Load Sample UK SME Roster (10 Staff)</button>
+            <button type="button" class="btn btn-sm" id="btn-clear-csv">Clear Roster</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div id="csv-dropzone" class="dropzone">
+            <strong>Drop a Staff CSV Here — Processed 100% Locally in Browser Memory</strong>
+            <p>Supports exports from Xero, BrightHR, BreatheHR, CharlieHR, Excel, or Google Sheets (never uploaded to any server).</p>
+            <input id="csv-file-input" class="file-input-hidden" type="file" accept=".csv,text/csv">
+            <button type="button" class="btn btn-sm" id="btn-browse-csv">Choose Local CSV File</button>
+          </div>
+
+          <div class="controls-grid" id="roster-settings-row">
+            <div class="control-field">
+              <label for="roster-dismissal-mode">Default Bulk Notice Mode</label>
+              <select id="roster-dismissal-mode">
+                <option value="worked" selected>Worked Notice (Max of Statutory 7d or Contractual)</option>
+                <option value="pilon">PILON / Immediate (ERA s.97(2) 7d Statutory Floor)</option>
+              </select>
+            </div>
+            <div class="control-field">
+              <label for="roster-review-buffer">Default Review Buffer (Days)</label>
+              <input id="roster-review-buffer" type="number" min="0" max="90" step="1" value="14">
+            </div>
+          </div>
+
+          <div class="control-field">
+            <label for="csv-paste-input">Or Paste CSV Directly Below</label>
+            <textarea id="csv-paste-input" placeholder="Employee Name,Start Date,Notice Weeks,Department&#10;Oliver Bennett,2026-05-11,1,Operations&#10;Noah Evans,2026-08-31,1,Commercial"></textarea>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="btn-scan-csv">Scan Roster Locally</button>
+          </div>
+
+          <div id="roster-error-box" class="alert-box alert-danger hidden" role="alert"></div>
+
+          <div id="roster-results-wrap" class="hidden">
+            <div class="stat-grid" id="roster-summary-grid"></div>
+
+            <div class="btn-row">
+              <button type="button" class="btn btn-green" id="btn-export-roster-csv">Export Safe Risk Alert CSV (Formula-Protected)</button>
+              <button type="button" class="btn btn-primary" id="btn-export-roster-ics">Download Team 60/30/14d Alerts (.ics Calendar)</button>
+            </div>
+
+            <div class="filter-bar" id="roster-filter-bar" aria-label="Filter employees by risk window"></div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Employee &amp; Dept</th>
+                    <th>Start Date</th>
+                    <th>Risk Status</th>
+                    <th>6m Protection Date</th>
+                    <th>Latest Safe Notice</th>
+                    <th>Safe Days / Review</th>
+                    <th>Letters</th>
+                  </tr>
+                </thead>
+                <tbody id="roster-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="letters-root">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Step 3: 4 ACAS-Aligned UK Probation Operational Letter Templates</h2>
+            <p class="section-desc">
+              Auto-populated with the currently selected employee’s name, department, 6-month protection cliff, and notice cutoff. One-click copy or clean PDF print.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="alert-box alert-amber no-print">
+            <strong>Operational Drafts Only — Not Legal Advice:</strong> Always tailor these drafts to your employment contract, check for Day-One statutory protections (discrimination, pregnancy, whistleblowing, health &amp; safety), and seek qualified UK employment advice for high-risk dismissals.
+          </div>
+
+          <div class="controls-grid no-print">
+            <div class="control-field">
+              <label for="letter-company">Your UK Company Name</label>
+              <input id="letter-company" type="text" value="Northbridge Precision Ltd" autocomplete="off">
+            </div>
+            <div class="control-field">
+              <label for="letter-manager">Signing Manager / HR Lead</label>
+              <input id="letter-manager" type="text" value="Claire Whitfield (Operations Director)" autocomplete="off">
+            </div>
+          </div>
+
+          <p class="sub-meta-note no-print" id="letter-target-note"></p>
+          <div class="tab-row no-print" id="letter-tabs" role="tablist"></div>
+
+          <div class="letter-preview">
+            <div class="letter-preview-head no-print">
+              <div class="letter-subject" id="letter-subject"></div>
+              <div class="btn-row">
+                <button type="button" class="btn btn-sm btn-primary" id="btn-copy-letter">Copy Letter</button>
+                <button type="button" class="btn btn-sm" id="btn-print-letter">Print / Save PDF</button>
+              </div>
+            </div>
+            <pre class="letter-body" id="letter-body"></pre>
+          </div>
+          <p class="sub-meta-note hidden no-print" id="letter-copy-feedback" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="toolkit-pack-root">
+      <div class="container">
+        <div class="pack-card">
+          <div class="pack-grid">
+            <div>
+              <span class="badge badge-brand">Optional Add-On · Core Web Tools Stay Free</span>
+              <h2>UK 2027 Probation Compliance Pack (Manager Edition)</h2>
+              <p class="section-desc">
+                Want ready-to-share offline Word/PDF manager packs for your line managers without subscribing to recurring HR software?
+              </p>
+              <ul class="pack-list">
+                <li>Editable Word (.docx) &amp; PDF versions of all 4 UK probation workflow letters</li>
+                <li>30 / 60 / 120-Day structured probation scorecard &amp; evidence log</li>
+                <li>Line-manager probation review meeting script &amp; appeal checklist</li>
+                <li>Board-ready 1-page briefing on the 1 Jan 2027 6-month uncapped cliff</li>
+              </ul>
+            </div>
+            <div class="pack-cta-box">
+              <div class="label sub-meta">One-Time Downloadable Bundle</div>
+              <div class="pack-price">£15 / $19 one-off</div>
+              <p class="sub-meta-note">No recurring subscription. Core web calculator, CSV scanner, .ics export &amp; letter previews remain 100% free.</p>
+              <div class="btn-row" id="pack-cta-slot"></div>
+              <div id="pack-fallback-box" class="alert-box alert-brand hidden" role="status">
+                <strong>Direct Creem Checkout Pending Activation — Free Web Tools Are 100% Live</strong>
+                <div class="sub-meta-note">Every core tool on this site (single-employee cliff calculator, bulk local CSV roster scan, RFC 5545 .ics calendar export, and all 4 copy/print ACAS-aligned operational letters) is completely free and usable right now without paying. The optional £15 / $19 downloadable Manager Pack (editable .docx letters, structured probation scorecard, and manager interview script) is awaiting Creem checkout activation.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="hr-software-root">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Step 4: 6 UK HR Software Platforms for Automated Probation Tracking (GBP)</h2>
+            <p class="section-desc">
+              Compare BrightHR, BreatheHR, Employment Hero, CharlieHR, Factorial, and Deel for managing UK 6-month probation milestones automatically.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="controls-grid">
+            <div class="control-field">
+              <label for="hr-headcount">UK Team Headcount</label>
+              <input id="hr-headcount" type="number" min="1" max="500" step="1" value="15">
+              <span class="hint">Updates estimated monthly &amp; 12-month GBP spend live.</span>
+            </div>
+            <div class="control-field">
+              <label for="hr-include-vat">UK VAT Display</label>
+              <label class="toggle-item">
+                <input id="hr-include-vat" type="checkbox" checked>
+                Include 20% UK VAT in GBP Estimates
+              </label>
+              <span class="hint">Uncheck if VAT-registered and reclaiming input VAT.</span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>UK HR Software Provider</th>
+                  <th>Probation &amp; Compliance Features</th>
+                  <th>Est. Monthly (GBP)</th>
+                  <th>Est. 12-Month Total</th>
+                  <th>Partner Link</th>
+                </tr>
+              </thead>
+              <tbody id="hr-software-body"></tbody>
+            </table>
+          </div>
+
+          <div class="disclosure-bar">
+            <strong>Transparent Affiliate Disclosure:</strong> Partner links on this page carry rel=&quot;sponsored&quot; and may earn us a referral commission at no extra cost to you. Calculator results, deadline math, and risk rankings are 100% independent. Pricing figures are published list or typical SME quote estimates verified 2027-01-01; always confirm current UK pricing directly with the vendor.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="seo-library-root">
+      <div class="container">
+        <h2>UK 2027 6-Month Probation Guides &amp; HR Software Comparisons</h2>
+        <div class="grid-3">
+          
+            <a class="guide-card" href="./guides/uk-6-month-probation-cliff-2027-guide.html">
+              <span class="badge badge-brand">1 January 2027 Law</span>
+              <h3>UK 6-Month Unfair Dismissal Cliff (1 January 2027): Complete Employer &amp; HR Guide</h3>
+              <p>From 1 January 2027, ordinary unfair dismissal protection drops from 2 years to 6 months, compensation becomes uncapped, and written reasons apply at 6 months. Here is what UK SMEs must change.</p>
+            </a>
+          
+            <a class="guide-card" href="./guides/pilon-statutory-notice-trap-era-s97.html">
+              <span class="badge badge-brand">ERA s.97(2) PILON Trap</span>
+              <h3>The PILON &amp; Statutory Notice Trap (ERA 1996 s.97(2)): Why Instant Firing at Month 5.8 Fails</h3>
+              <p>Paying in lieu of notice (PILON) or dismissing without notice does NOT stop the statutory 1-week notice clock from pushing an employee over the 6-month unfair dismissal threshold.</p>
+            </a>
+          
+            <a class="guide-card" href="./guides/2026-h2-hires-transition-checklist.html">
+              <span class="badge badge-brand">2026 H2 Transition</span>
+              <h3>2026 H2 Hires Transition Checklist: Who Gained Immediate Protection on 1 January 2027?</h3>
+              <p>Exact breakdown of UK staff hired before 1 July 2026 versus 1 July–31 December 2026, plus how to audit your full team CSV locally in 60 seconds.</p>
+            </a>
+          
+            <a class="guide-card" href="./guides/probation-extension-vs-statutory-6-month-limit.html">
+              <span class="badge badge-brand">Probation Extensions</span>
+              <h3>Extending Probation Past 6 Months in 2027: Why Contractual Extensions Do Not Pause Statutory Rights</h3>
+              <p>Many UK managers assume extending a probation clause from 6 to 9 months delays unfair dismissal rights. It does not. Learn how contractual probation differs from ERA continuous service.</p>
+            </a>
+          
+            <a class="guide-card" href="./guides/day-one-rights-acas-fair-probation-process.html">
+              <span class="badge badge-brand">Day-One Rights &amp; ACAS</span>
+              <h3>Day-One Dismissal Rights &amp; ACAS-Aligned Probation Reviews (2027 UK Checklist)</h3>
+              <p>Being under 6 months’ service never gives a free pass to dismiss unfairly. Review Day-One statutory protections and fair ACAS probation steps before issuing any outcome letter.</p>
+            </a>
+          
+          
+            <a class="guide-card" href="./compare/brighthr-vs-breathehr-vs-employment-hero.html">
+              <span class="badge badge-green">HR Software Comparison</span>
+              <h3>BrightHR vs BreatheHR vs Employment Hero (2027): Best UK HR Software for 6-Month Probation Tracking</h3>
+              <p>Side-by-side GBP pricing &amp; probation workflow comparison of BreatheHR, Employment Hero UK, and BrightHR for 10, 25, and 50-person UK SMEs.</p>
+            </a>
+          
+            <a class="guide-card" href="./compare/charliehr-vs-factorial-vs-breathehr.html">
+              <span class="badge badge-green">HR Software Comparison</span>
+              <h3>CharlieHR vs Factorial vs BreatheHR (2027): UK SME Probation &amp; Onboarding Software Comparison</h3>
+              <p>Compare CharlieHR, Factorial UK, and BreatheHR on automated probation review reminders, review scorecards, and real GBP costs for UK startups and SMEs.</p>
+            </a>
+          
+            <a class="guide-card" href="./compare/deel-vs-employment-hero-uk-remote-teams.html">
+              <span class="badge badge-green">HR Software Comparison</span>
+              <h3>Deel vs Employment Hero (2027): Managing UK 6-Month Probation Risks for Remote &amp; Hybrid Teams</h3>
+              <p>Compare Deel HR (free up to 200 direct employees) against Employment Hero UK and CharlieHR for managing UK 2027 probation dates across distributed teams.</p>
+            </a>
+          
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>UKProbationCheck</h4>
+          <p>100% browser-local UK 2027 6-month unfair dismissal cliff calculator, bulk CSV probation roster scanner, RFC 5545 .ics reminder generator &amp; ACAS-aligned operational templates. Zero staff data uploaded. Verified 2027-01-01.</p>
+        </div>
+        <div>
+          <h4>UK 2027 Probation Guides</h4>
+          <ul>
+            <li><a href="./guides/uk-6-month-probation-cliff-2027-guide.html">1 January 2027 Law</a></li>
+            <li><a href="./guides/pilon-statutory-notice-trap-era-s97.html">ERA s.97(2) PILON Trap</a></li>
+            <li><a href="./guides/2026-h2-hires-transition-checklist.html">2026 H2 Transition</a></li>
+            <li><a href="./guides/probation-extension-vs-statutory-6-month-limit.html">Probation Extensions</a></li>
+            <li><a href="./guides/day-one-rights-acas-fair-probation-process.html">Day-One Rights &amp; ACAS</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>UK HR Software Comparisons</h4>
+          <ul>
+            <li><a href="./compare/brighthr-vs-breathehr-vs-employment-hero.html">BrightHR vs BreatheHR vs Employment Hero (2027)</a></li>
+            <li><a href="./compare/charliehr-vs-factorial-vs-breathehr.html">CharlieHR vs Factorial vs BreatheHR (2027)</a></li>
+            <li><a href="./compare/deel-vs-employment-hero-uk-remote-teams.html">Deel vs Employment Hero (2027)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Sister UK Compliance Tools &amp; Legal</h4>
+          <ul>
+            <li><a href="https://ukmtd.solxkit.com/" target="_blank" rel="noopener noreferrer">UKMTDCalc (April 2027 £30k MTD)</a></li>
+            <li><a href="https://ukbik.solxkit.com/" target="_blank" rel="noopener noreferrer">UKBiKCalc (April 2027 Mandatory BiK &amp; July Class 1A)</a></li>
+            <li><a href="./methodology.html">ERA 1996 Methodology &amp; Sources</a></li>
+            <li><a href="./disclosure.html">Zero-Upload Privacy &amp; Affiliate Disclosure</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Informational &amp; operational workflow tool only — NOT regulated UK legal advice. Always verify contractual clauses, ACAS Code of Practice steps, and Day-One statutory protections with a qualified UK employment solicitor or ACAS before taking dismissal action. Partner links on this page carry rel=&quot;sponsored&quot; and may earn us a referral commission at no extra cost to you. Calculator results, deadline math, and risk rankings are 100% independent.
+      </div>
+    </div>
+  </footer>
+  <script defer src="./data/config.js"></script>
+  <script defer src="./assets/js/probation-engine.js"></script>
+  <script defer src="./assets/js/roster-tools.js"></script>
+  <script defer src="./assets/js/app.js"></script>
+</body>
+</html>
